@@ -7,4 +7,4 @@ Become a pirate! That means:
 * keep things civil and tidy
 * take part in extremely informal co-op decisionmaking
 
-contact us at [the mailing list](/) to learn more.
+contact us at [the mailing list](http://p.irateship.com) to learn more.
