@@ -8,7 +8,10 @@ Feel free to add any other useful info here.
 
 ###Mailing lists
 
-There are three mailing lists: [pirateship-crew](https://groups.google.com/group/pirateship-crew/) for the current active members. [irateship](https://groups.google.com/group/irateship/) for past members and close friends of the ship. [pirateship-announce](https://groups.google.com/group/pirateship-announce/) for email blasts about public events.
+There are three mailing lists: 
+* [pirateship-crew](https://groups.google.com/group/pirateship-crew/) for the current active members.
+* [irateship](https://groups.google.com/group/irateship/) for past members and close friends of the ship.
+* [pirateship-announce](https://groups.google.com/group/pirateship-announce/) for email blasts about public events.
 
 ###Guidelines
 
