@@ -36,6 +36,12 @@ We are iterating on some guidelines (mostly collected over the past few years of
 
 ### Food Guidelines
 
+#### Flies
+Flies love the pirateship. Certain trash, like the waste from microwavable meals, gives the flies places to have orgies all up in the pirateship. Fly orgies should not be tolerated! If waste has foodstuff still on it or in it, especially of the liquid kind, please dispose of it outside of the pirateship. There are a number of trash containers in the Market Basket parking lot, there is a public garbage receptacle at the corner of the Market Basket and the cemetery at the bus stop, and there might be disposal options in the auto alley.
+
+Even the closed garbage lid of the curbside garbage bucket might not be enough to keep the flies from having their sex parties all up in our ship. That experiment is in progress.
+
+#### Communal
 Generally speaking, if food or drink are left out in the open, even on one's desk, the assumption is that it is open game for all to consume (especially when the owner is out).
 
 If food or drink are not for share, label the food/drink with something like "Plague Inside, Do Not Throw Away". This will be an indication of non-community consumables.
