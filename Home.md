@@ -33,3 +33,11 @@ We are iterating on some guidelines (mostly collected over the past few years of
 
 * The soldering table is for common use. And are the bulk parts on it.
 * There is a projector screen over the soldering table. There is a projector you can use on top of the server closet.
+
+### Food Guidelines
+
+Generally speaking, if food or drink are left out in the open, even on one's desk, the assumption is that it is open game for all to consume (especially when the owner is out).
+
+If food or drink are not for share, label the food/drink with something like "Plague Inside, Do Not Throw Away". This will be an indication of non-community consumables.
+
+Help yourself to food left out as such, but be respectful of trash. If you eat the last of something, dispose of the container. There's nothing worse than being amazed that a bag of candy survived the weekend only to find out the bag did survive... with nothing left in it. In other words, the kindness of sharing food should not be met with the kindness of another leaving trash in its place.
