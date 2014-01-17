@@ -5,8 +5,8 @@ If you're a new member, please check out the guidelines below, and be sure you'r
 ###Mailing lists
 
 There are three mailing lists: 
-* [pirateship-crew](https://groups.google.com/group/pirateship-crew/) for the current active members.
-* [irateship](https://groups.google.com/group/irateship/) for past and present members, and close friends of the ship.
+* [irateship](https://groups.google.com/group/irateship/) our main list, for past and present members, and friends of the ship.
+* [pirateship-crew](https://groups.google.com/group/pirateship-crew/) for the current active members: this list is for fees, logistics, and votes.
 * [pirateship-announce](https://groups.google.com/group/pirateship-announce/) for email blasts about public events.
 * semi-affiliated synth list started by Rob Ochshorn: http://lists.rmozone.com/listinfo.cgi/synth-rmozone.com
 ###Real-time feedback
