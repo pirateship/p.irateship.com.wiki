@@ -24,6 +24,7 @@ We are iterating on some guidelines (mostly collected over the past few years of
 * that means that if we do have a rent shortfall (hasn't happened for many months) we share the shortage (one membership short would be $200 split roughly 14 ways, or $13 each)
 * we are pretty disorganized about things, but usually if you don't know, just ask the list. for example, we've been in the space almost 3 years and are just recently figuring out if we can get mail picked up there, not to mention trash (thanks to various people voluntarily tackling these issues)
 * we prefer that people make a commitment to 6 months, and give 30 days notice before leaving; when you do leave, * we ask that you help get the word out to find a replacement for your spot
+* if you have a half-membership with someone, one of you must be the "lead" member and be responsible for the full share being paid. If one of you leaves, the other agrees to take over the full $200 share
 
 **Some space-use-related and common-property guidelines:**
 
