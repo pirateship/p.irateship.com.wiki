@@ -44,3 +44,7 @@ Generally speaking, if food or drink are left out in the open, even on one's des
 If food or drink are not for share, label the food/drink with something like "Plague Inside, Do Not Throw Away". This will be an indication of non-community consumables.
 
 Help yourself to food left out as such, but be respectful of trash. If you eat the last of something, dispose of the container. There's nothing worse than being amazed that a bag of candy survived the weekend only to find out the bag did survive... with nothing left in it. In other words, the kindness of sharing food should not be met with the kindness of another leaving trash in its place.
+
+###Artisans
+
+The pirateship has a group Artisans membership. Guidelines for that will go here; Shilei and Seth are point people for this. 
