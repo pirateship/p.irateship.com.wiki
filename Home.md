@@ -6,9 +6,10 @@ If you're a new member, please check out the guidelines below, and be sure you'r
 
 There are three mailing lists: 
 * [irateship](https://groups.google.com/group/irateship/) our main list, for past and present members, and friends of the ship.
-* [pirateship-crew](https://groups.google.com/group/pirateship-crew/) for the current active members: this list is for fees, logistics, and votes.
-* [pirateship-announce](https://groups.google.com/group/pirateship-announce/) for email blasts about public events.
+* [pirateship-crew](https://groups.google.com/group/pirateship-crew/) for the current active members: this list is for fees, logistics, and votes only.
+* [pirateship-announce](https://groups.google.com/group/pirateship-announce/) for email blasts about public events. This is inactive.
 * semi-affiliated synth list started by Rob Ochshorn: http://lists.rmozone.com/listinfo.cgi/synth-rmozone.com
+
 ###Real-time feedback
 
 There are at least two channels on the old IRC bandwidths, which are still sometimes occasionally heard on AM bands repeating mysterious numbers even today.
@@ -30,6 +31,12 @@ We are iterating on some guidelines (mostly collected over the past few years of
 
 * The soldering table is for common use. And are the bulk parts on it.
 * There is a projector screen over the soldering table. There is a projector you can use on top of the server closet.
+
+###Map
+
+Please keep yourself updated on this map so we know whose space is whose: 
+
+https://docs.google.com/presentation/d/1VFayMmUcpGjA1QlgA8iBCAUMnz8W3b4xu6-AvprXrPM/edit#slide=id.p
 
 ### Food Guidelines
 
