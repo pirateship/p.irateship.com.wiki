@@ -16,6 +16,8 @@ There are at least two channels on the old IRC bandwidths, which are still somet
 * #p.irateship on OFTC
 * #treehouse on OFTC
 
+Web IRC client: http://chat.treehouse.su/?channels=p.irateship,treehouse
+
 ###Guidelines
 
 We are iterating on some guidelines (mostly collected over the past few years of operating, but never really written down until now) which we hope will a) help the ship run smoothly and b) help prospective members decide if this a totally sweet place or a terrible reign of hardasses:
