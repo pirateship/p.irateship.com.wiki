@@ -7,5 +7,5 @@ All of these tools should live in the [bow of the ship](bow of the ship).
 Here are some of them:
 
 + Hot air reflow station
-+ hammer(?)
++ hammer (the one with the wooden handle is a maybe, the yellow one is private use)
 + assorted screwdrivers
