@@ -10,6 +10,13 @@ There are three mailing lists:
 * [pirateship-announce](https://groups.google.com/group/pirateship-announce/) for email blasts about public events. This is inactive.
 * semi-affiliated synth list started by Rob Ochshorn: http://lists.rmozone.com/listinfo.cgi/synth-rmozone.com
 
+###Members
+
+List yourself here if you like!
+
+* Jeff Warren
+
+
 ###Real-time feedback
 
 There are at least two channels on the old IRC bandwidths, which are still sometimes occasionally heard on AM bands repeating mysterious numbers even today.
