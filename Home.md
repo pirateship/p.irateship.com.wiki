@@ -21,9 +21,7 @@ List yourself here if you like!
 
 There are at least two channels on the old IRC bandwidths, which are still sometimes occasionally heard on AM bands repeating mysterious numbers even today.
 * #p.irateship on OFTC
-* #treehouse on OFTC
 
-Web IRC client: http://chat.treehouse.su/?channels=p.irateship,treehouse
 
 ###Guidelines
 
@@ -63,4 +61,4 @@ Help yourself to food left out as such, but be respectful of trash. If you eat t
 
 ###Artisans
 
-The pirateship has a group Artisans membership. Guidelines for that will go here; Shilei and Seth are point people for this. 
+The pirateship has a group Artisans membership. Guidelines for that will go here; Lia and Seth are point people for this. 
