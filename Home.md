@@ -15,6 +15,9 @@ There are three mailing lists:
 List yourself here if you like!
 
 * Jeff Warren
+* Lia Rudolph
+* Seth Woodworth
+* Alex Jarvis
 
 
 ###Real-time feedback
@@ -27,6 +30,7 @@ There are at least two channels on the old IRC bandwidths, which are still somet
 
 We are iterating on some guidelines (mostly collected over the past few years of operating, but never really written down until now) which we hope will a) help the ship run smoothly and b) help prospective members decide if this a totally sweet place or a terrible reign of hardasses:
 
+* we have a sweet anti-harassment policy, based on one from the Ada Initiative. view it here: http://pirateship.github.com/anti-harassment.html
 * membership fees are due on the 23rd of each month, for the following month -- this leaves time for all checks to clear, etc.
 * we are a co-op, although we rarely vote on things and are pretty low-key. But you do have a say in decision making if you choose to voice it.
 * that means that if we do have a rent shortfall (hasn't happened for many months) we share the shortage (one membership short would be $200 split roughly 14 ways, or $13 each)
@@ -36,8 +40,8 @@ We are iterating on some guidelines (mostly collected over the past few years of
 
 **Some space-use-related and common-property guidelines:**
 
-* The soldering table is for common use. And are the bulk parts on it.
-* There is a projector screen over the soldering table. There is a projector you can use on top of the server closet.
+* The Workbench by the front door is for common use, as are the materials and tools on the shelves next to it.
+* There is a projector screen over the soldering table. There is a projector you can use _somewhere_.
 
 ###Map
 
