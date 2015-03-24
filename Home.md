@@ -12,7 +12,7 @@ There are three mailing lists:
 
 ###Members
 
-List yourself here if you like!
+New Members, List yourself here!
 
 * Jeff Warren
 * Lia Rudolph
@@ -64,6 +64,14 @@ If food or drink are not for share, label the food/drink with something like "Pl
 
 Help yourself to food left out as such, but be respectful of trash. If you eat the last of something, dispose of the container. There's nothing worse than being amazed that a bag of candy survived the weekend only to find out the bag did survive... with nothing left in it. In other words, the kindness of sharing food should not be met with the kindness of another leaving trash in its place.
 
-###Artisans
+### Lost and Found
+Items left out progress from public spaces to lost-and-found to reuse.
+
+Items left in public spaces go into a lost and found shelf in the hallway. When that shelf gets full, a ship member sends out a warning to the list, and about a week later, things go into reuse. Anything in reuse is yours to take/sell/dryhump/whatever.
+
+### Artisans
 
 The pirateship has a group Artisans membership. Guidelines for that will go here; Lia and Seth are point people for this. 
+
+### New Members
+Once you've read this, send out an email to pirateship-crew announcing that you've been through this.
