@@ -1,1 +1,1 @@
-https://forms.dwollalabs.com/pirateship-dues
+At the P.irateship, we offer full shares at $200 dollars, and half-shares at $100 dollars. Full shares equal larger spaces, half-shares are smaller.
