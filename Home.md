@@ -50,6 +50,15 @@ Please keep yourself updated on this map so we know whose space is whose:
 
 https://docs.google.com/presentation/d/1VFayMmUcpGjA1QlgA8iBCAUMnz8W3b4xu6-AvprXrPM/edit#slide=id.p
 
+###Payment process
+
+1. We use a payment system (currently PayPal, prob. transitioning to Dwolla) to collect dues
+2. To track dues and assets, we [use this Google Spreadsheet](https://docs.google.com/spreadsheet/ccc?key=0AlY4Tg28DhosdF90TERLZlRPT000dF9QZGQ1UUVfbnc&usp=drive_web#gid=10), which the dues collector (currently Jarvis, formerly Jeff W) maintains. This should be readable by all current members.
+3. To avoid a situation where the dues collector bears huge expenses on behalf of the group, they are allowed to keep funds in their account (until we get a group account) as long as it's carefully and transparently tracked.
+
+
+****
+
 ### Food Guidelines
 
 #### Flies
