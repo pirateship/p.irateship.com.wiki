@@ -57,8 +57,11 @@ https://docs.google.com/presentation/d/1VFayMmUcpGjA1QlgA8iBCAUMnz8W3b4xu6-AvprX
 3. To avoid a situation where the dues collector bears huge expenses on behalf of the group, they are allowed to keep funds in their account (until we get a group account) as long as it's carefully and transparently tracked.
 4. When payments come in, they're preferably fwded/shared with the "captains" list (a legacy name not implying authority) for transparency, and then entered in the log, on p2 of the sheet.
 5. Payments are also entered in the schedule, which shows who is late, and should show current collected dues for this month, how many members/shares there are, total assets, and what our total dues for the month are. 
-6. On the 23rd of the month, each member should pay (ideally with recurring billing) their shares for the coming month's expenses. This allows for enough time to clear the money from (paypal etc) and get sent in a check by the start of the month. 
+6. On the 23rd of the month, each member should pay (ideally with recurring billing) their shares for the coming month's expenses. This allows for enough time to clear the money from (paypal etc) and get sent in a check by the start of the month. Members covering ship expenses like internet or Artisans membership can deduct that from their payment or get reimbursed if they request on the pirateship-crew list (for transparency) and this is also entered in the expenses section of the Schedule as well as in the Log. 
+7. Dues collector may be reimbursed for transaction fees from the ship account. 
+8. If rent is short, the deficit is divided amongst the members by share, due immediately. 
 
+Final step: [there was broad support] for increasing dues one month earlier -- i.e. if there is less than one month's rent plus expenses (currently approx $3400), dues increase to maintain that buffer. This has yet to be implemented.
 
 ****
 
