@@ -32,7 +32,7 @@ We are iterating on some guidelines (collected over the past few years of operat
 * membership fees are due on the 23rd of each month, for the following month -- this leaves time for all checks to clear, etc.
 * we are a co-op, with periodic votes and email discussions on things.  
 * that means that if we do have a rent shortfall (which happens once in a while) we share the shortage (one membership short would be $200 split roughly 14 ways, or $13 extra each).
-* Some things are very much left to chance, but after three years, we have managed to have stable internet, trash pickup and receiving mail.  People have run small business and kickstarter campaign funds out of here.   And as always, if you don't know, ask the list.  Thanks to various people voluntarily tackling these issues
+* Some things are very much left to chance, but after three years, we have managed to have stable internet, trash pickup and receiving mail (Unfortunately, recycling is still carry-in, carry-out).  People have run small businesses and kickstarter campaign funds out of here.   And as always, if you don't know, ask the list.  Thanks to various people voluntarily tackling these issues
 * we prefer that people make a commitment to 6 months, and give 30 days notice before leaving; when you do leave, * we ask that you help get the word out to find a replacement for your spot
 * if you have a half-membership with someone, one of you must be the "lead" member and be responsible for the full share being paid. If one of you leaves, the other agrees to take over the full $200 share
 
