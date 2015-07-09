@@ -19,23 +19,20 @@ New Members, List yourself here!
 * Seth Woodworth
 * Alex Jarvis
 * Al Carter
+* Noah Vawter
 
 
-###Real-time feedback
-
-There are at least two channels on the old IRC bandwidths, which are still sometimes occasionally heard on AM bands repeating mysterious numbers even today.
-* #p.irateship on OFTC
 
 
 ###Guidelines
 
-We are iterating on some guidelines (mostly collected over the past few years of operating, but never really written down until now) which we hope will a) help the ship run smoothly and b) help prospective members decide if this a totally sweet place or a terrible reign of hardasses:
+We are iterating on some guidelines (collected over the past few years of operating) which we hope will a) help the ship run smoothly and b) help prospective members decide if this a totally sweet place or a terrible reign of hardasses:
 
 * we have a sweet anti-harassment policy, based on one from the Ada Initiative. view it here: http://pirateship.github.com/anti-harassment.html
 * membership fees are due on the 23rd of each month, for the following month -- this leaves time for all checks to clear, etc.
-* we are a co-op, although we rarely vote on things and are pretty low-key. But you do have a say in decision making if you choose to voice it.
-* that means that if we do have a rent shortfall (hasn't happened for many months) we share the shortage (one membership short would be $200 split roughly 14 ways, or $13 each)
-* we are pretty disorganized about things, but usually if you don't know, just ask the list. for example, we've been in the space almost 3 years and are just recently figuring out if we can get mail picked up there, not to mention trash (thanks to various people voluntarily tackling these issues)
+* we are a co-op, with periodic votes and email discussions on things.  
+* that means that if we do have a rent shortfall (which happens once in a while) we share the shortage (one membership short would be $200 split roughly 14 ways, or $13 extra each).
+* Some things are very much left to chance, but after three years, we have managed to have stable internet, trash pickup and receiving mail.  People have run small business and kickstarter campaign funds out of here.   And as always, if you don't know, ask the list.  Thanks to various people voluntarily tackling these issues
 * we prefer that people make a commitment to 6 months, and give 30 days notice before leaving; when you do leave, * we ask that you help get the word out to find a replacement for your spot
 * if you have a half-membership with someone, one of you must be the "lead" member and be responsible for the full share being paid. If one of you leaves, the other agrees to take over the full $200 share
 
@@ -64,6 +61,11 @@ https://docs.google.com/presentation/d/1VFayMmUcpGjA1QlgA8iBCAUMnz8W3b4xu6-AvprX
 Final step: [there was broad support] for increasing dues one month earlier -- i.e. if there is less than one month's rent plus expenses (currently approx $3400), dues increase to maintain that buffer. This has yet to be implemented.
 
 ****
+###Real-time feedback
+
+There are at least two channels on the old IRC bandwidths, which are still sometimes occasionally heard on AM bands repeating mysterious numbers even today.
+* #p.irateship on OFTC
+
 
 ### Food Guidelines
 
