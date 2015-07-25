@@ -49,8 +49,8 @@ https://docs.google.com/presentation/d/1VFayMmUcpGjA1QlgA8iBCAUMnz8W3b4xu6-AvprX
 
 ###Payment process
 
-1. We use a payment system (currently PayPal, prob. transitioning to Dwolla) to collect dues
-2. To track dues and assets, we [use this Google Spreadsheet](https://docs.google.com/spreadsheet/ccc?key=0AlY4Tg28DhosdF90TERLZlRPT000dF9QZGQ1UUVfbnc&usp=drive_web#gid=10), which the dues collector (currently Jarvis, formerly Jeff W) maintains. This should be readable by all current members.
+1. We use a payment system (Dwolla) to collect dues
+2. To track dues and assets, we [use this Google Spreadsheet](https://docs.google.com/spreadsheet/ccc?key=0AlY4Tg28DhosdF90TERLZlRPT000dF9QZGQ1UUVfbnc&usp=drive_web#gid=10), which the dues collector (currently Jordan Badvibe) maintains. This should be readable by all current members.
 3. To avoid a situation where the dues collector bears huge expenses on behalf of the group, they are allowed to keep funds in their account (until we get a group account) as long as it's carefully and transparently tracked.
 4. When payments come in, they're preferably fwded/shared with the "captains" list (a legacy name not implying authority) for transparency, and then entered in the log, on p2 of the sheet.
 5. Payments are also entered in the schedule, which shows who is late, and should show current collected dues for this month, how many members/shares there are, total assets, and what our total dues for the month are. 
@@ -85,6 +85,13 @@ Help yourself to food left out as such, but be respectful of trash. If you eat t
 Items left out progress from public spaces to lost-and-found to reuse.
 
 Items left in public spaces go into a lost and found shelf in the hallway. When that shelf gets full, a ship member sends out a warning to the list, and about a week later, things go into reuse. Anything in reuse is yours to take/sell/dryhump/whatever.
+
+### Neighboring Makerspaces
+Massachusetts is a hotbed of maker/hacker space activity!  Pirateship is in contact and even shares members with people at the following makerspaces:
+* [Framingham Makerspace, in Framingham, MA](http://framinghammakerspace.org)
+* [Technocopia, in Worcester, MA](http://http://technocopia.org/)
+* [Artisan's Asylum, in Somerville, MA](http://artisansasylum.com)
+
 
 ### Artisans
 
