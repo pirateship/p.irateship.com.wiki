@@ -20,6 +20,7 @@ New Members, List yourself here!
 * Alex Jarvis
 * Al Carter
 * Noah Vawter
+* Stephanie MacLeod
 
 
 
