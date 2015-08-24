@@ -21,8 +21,8 @@ New Members, List yourself here!
 * Al Carter
 * Noah Vawter
 * Stephanie MacLeod
-
-
+* Justin (Mattarocchia) Copp
+* Maddie Copp
 
 
 ###Guidelines
