@@ -23,6 +23,7 @@ New Members, List yourself here!
 * Stephanie MacLeod
 * Justin (Mattarocchia) Copp
 * Maddie Copp
+* Owen Trueblood
 
 
 ###Guidelines
