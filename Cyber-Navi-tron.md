@@ -19,6 +19,9 @@ Pirateship Recruitment Video:
 * https://www.youtube.com/watch?v=DRFzYyTyIAc
 
 # Administrators
+Admin Wiki
+* https://alexandria.irateship.com/wiki
+
 Alumni
 * https://docs.google.com/spreadsheets/d/1fgIFVv_ekzXjhtpAbxoIGxf2784_XZiYr_Dk6TJ3s6A/edit#gid=0
 
