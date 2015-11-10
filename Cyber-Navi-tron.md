@@ -1,3 +1,7 @@
+# Members
+Pirateship Homepage:
+* http://p.irateship.com
+
 Pirateship Wiki:
 * https://github.com/pirateship/p.irateship.com/wiki
 
@@ -13,4 +17,14 @@ Noah's GDrive Folder:
 Pirateship Recruitment Video:
 * http://bit.ly/pshiprecruit
 * https://www.youtube.com/watch?v=DRFzYyTyIAc
+
+# Administrators
+Alumni
+* https://docs.google.com/spreadsheets/d/1fgIFVv_ekzXjhtpAbxoIGxf2784_XZiYr_Dk6TJ3s6A/edit#gid=0
+
+Onboard/Offboard
+* https://docs.google.com/document/d/1NSPQk-lEhAxcRnqH7L1oDN95PsDNtxXvTZGqxV2GBro/edit
+
+Welcome Email
+* https://docs.google.com/document/d/1GP5LzVyhr3t0urXSAUV8Ud_ziWnPeL3Aff5OubliP_0/edit
 
