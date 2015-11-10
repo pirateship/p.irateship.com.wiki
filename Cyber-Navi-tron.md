@@ -11,5 +11,6 @@ Noah's GDrive Folder:
 * https://drive.google.com/drive/folders/0B27wuPBwl_tbMXVFZnEzNVd6T0E
 
 Pirateship Recruitment Video:
+* http://bit.ly/pshiprecruit
 * https://www.youtube.com/watch?v=DRFzYyTyIAc
 
